@@ -1,0 +1,6 @@
+# Nunca versionar o .exe aqui — vai nas GitHub Releases
+*.exe
+*.exe.bak
+*.pdb
+.DS_Store
+Thumbs.db
